@@ -1,0 +1,4 @@
+com\credicampo\login\JakartaRestConfiguration.class
+com\credicampo\servlet\LoginServlet.class
+com\credicampo\login\resources\JakartaEE8Resource.class
+com\credicampo\util\Conexion.class
